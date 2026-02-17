@@ -1,0 +1,56 @@
+[
+  {
+    "cursor_x" : 0.46600000000000003,
+    "cursor_y" : 0.76300000000000001,
+    "file" : "interaction-1-00m00s000.png",
+    "index" : 1,
+    "timestamp" : 0,
+    "timestamp_ms" : 0,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.52600000000000002,
+    "cursor_y" : 0.80600000000000005,
+    "file" : "interaction-2-00m01s000.png",
+    "index" : 2,
+    "timestamp" : 1,
+    "timestamp_ms" : 1000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.434,
+    "cursor_y" : 0.65600000000000003,
+    "file" : "interaction-3-00m02s000.png",
+    "index" : 3,
+    "timestamp" : 2,
+    "timestamp_ms" : 2000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.155,
+    "cursor_y" : 0.17299999999999999,
+    "file" : "interaction-4-00m07s000.png",
+    "index" : 4,
+    "timestamp" : 7,
+    "timestamp_ms" : 7000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0,
+    "cursor_y" : 1,
+    "file" : "interaction-5-00m13s000.png",
+    "index" : 5,
+    "timestamp" : 13,
+    "timestamp_ms" : 13000,
+    "trigger" : "Space"
+  },
+  {
+    "cursor_x" : 0,
+    "cursor_y" : 1,
+    "file" : "interaction-6-00m13s000.png",
+    "index" : 6,
+    "timestamp" : 13,
+    "timestamp_ms" : 13000,
+    "trigger" : "Space"
+  }
+]
